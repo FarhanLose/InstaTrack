@@ -1,4 +1,5 @@
 name: Deploy static site to GitHub Pages
+# The iOS home-screen PNG is generated from the SVG source on every deployment.
 
 on:
   push:
