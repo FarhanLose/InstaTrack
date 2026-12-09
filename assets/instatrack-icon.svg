@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242629"/>
+      <stop offset=".52" stop-color="#111214"/>
+      <stop offset="1" stop-color="#08090a"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0f1f3"/>
+      <stop offset=".48" stop-color="#aeb1b7"/>
+      <stop offset="1" stop-color="#666a72"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="28%" cy="12%" r="85%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="180" height="180" rx="39" fill="url(#bg)"/>
+  <rect width="180" height="180" rx="39" fill="url(#glow)"/>
+  <rect x="1" y="1" width="178" height="178" rx="38" fill="none" stroke="#ffffff" stroke-opacity=".10" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#silver)" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M91 48H69c-14 0-22 8-22 22v39c0 14 8 22 22 22h19"/>
+    <path d="M91 48h20c14 0 22 8 22 22v20"/>
+    <circle cx="88" cy="88" r="19"/>
+  </g>
+  <circle cx="117" cy="63" r="5.3" fill="url(#silver)"/>
+  <g fill="url(#silver)">
+    <rect x="102" y="111" width="10" height="20" rx="3.8"/>
+    <rect x="117" y="102" width="10" height="29" rx="3.8"/>
+    <rect x="132" y="91" width="10" height="40" rx="3.8"/>
+  </g>
+</svg>
